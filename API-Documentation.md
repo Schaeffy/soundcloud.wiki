@@ -4,7 +4,7 @@
 
 ![soundcloud-dbdiagram]
 
-[soundcloud-dbdiagram]: ../assets/soundcloud_dbdiagram.png
+![image](https://user-images.githubusercontent.com/79663621/186999335-2269f5b1-beac-4419-90e4-fc760d27d5be.png)
 
 ## API Documentation
 
