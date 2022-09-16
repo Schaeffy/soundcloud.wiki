@@ -1,1 +1,1 @@
-Welcome to the soundcloud wiki!
+Welcome to the Soundclout wiki!
